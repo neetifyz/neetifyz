@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neetify</title>
+    <link rel="icon" type="image/x-icon" href=".favicon.ico">
+    <style>
+        @import url(https://fonts.bunny.net/css?family=space-grotesk:400);
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-weight: normal;
+        }
+        
+        body {
+            font-family: "Space Grotesk", monospace;
+            max-width: 680px;
+            margin: 77px;
+            overflow-wrap: break-word;
+        }
+
+        main {
+            margin-top: 1rem;
+        }
+
+        nav span, nav a
+        {
+            display: inline;
+        }
+
+        a {
+            text-decoration: none;
+            color: #761F21;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .projects {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .card {
+            display: block;
+            padding: 1rem;
+            color: inherit;
+            transition: all 0.2s;
+            border: 1px solid black;
+        }
+
+        .card:hover {
+            border-color: #761F21;
+            transform: translateY(-2px);
+            box-shadow: 4px 4px 0 #761F21;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            color: #761F21;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.35rem;
+        }
+
+        .tags-bottom {
+            margin-top: 0.6rem;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            padding: 0.15rem 0.4rem;
+            border: 1px solid currentColor;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <span>neetify / </span> <span><a href="https://github.com/neetifyz" target="_blank">github</a></span>
+        <br>
+        <span>email / </span> <span><a href="mailto:neetify@neetify.dev" target="_blank">neetify@neetify.dev</a></span>
+    </nav>
+    <main>
+        <section class="projects">
+            <a class="card" href="https://github.com/neetifyz/soft-17" target="_blank">
+                <div class="card-top">
+                    <h3>$OFT 17</h3>
+                    <!-- <div class="tags"><span class="tag">Web</span></div> -->
+                </div>
+                <p>A flask web-application mimicking the game of blackjack (with registration and database integration).</p>
+                <div class="tags tags-bottom">
+                    <span class="tag">Python</span>
+                    <span class="tag">Flask</span>
+                    <span class="tag">Flask-SQLAlchemy</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Vercel</span>
+                    <span class="tag">Neon</span>
+                </div>
+            </a>
+
+            <a class="card" href="https://github.com/neetifyz/cpp" target="_blank">
+                <div class="card-top">
+                    <h3>Competitive Programming</h3>
+                    <!-- <div class="tags"><span class="tag">Archive</span></div> -->
+                </div>
+                <p>A repository for my competitive programming repertoire with use of the C++ language.</p>
+                <div class="tags tags-bottom">
+                    <span class="tag">C++</span>
+                    <span class="tag">WSL</span>
+                </div>
+            </a>
+            
+            <a class="card" href="https://github.com/FRC-11755-ShadowCrystal-Engineering/website" target="_blank">
+                <div class="card-top">
+                    <h3>SHADOWCRYSTAL</h3>
+                    <div class="tags"><span class="tag">Emeritus Maintainer</span></div>
+                </div>
+                <p>The repository for ShadowCrystal Engineering's website, built with Astro.</p>
+                <div class="tags tags-bottom">
+                    <span class="tag">Astro</span>
+                    <span class="tag">Lenis</span>
+                    <span class="tag">OGL</span>
+                </div>
+            </a>
+        </section>
+    </main>
+</body>
+</html>
