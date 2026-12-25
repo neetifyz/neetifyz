@@ -1,0 +1,81 @@
+@import url(https://fonts.bunny.net/css?family=space-grotesk:400);
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-weight: normal;
+}
+
+body {
+    font-family: "Space Grotesk", monospace;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem;
+    overflow-wrap: break-word;
+}
+
+main {
+    margin-top: 1rem;
+}
+
+nav span, nav a
+{
+    display: inline;
+}
+
+a {
+    text-decoration: none;
+    color: #761F21;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.projects {
+    display: grid;
+    gap: 1rem;
+}
+
+.card {
+    display: block;
+    padding: 1rem;
+    color: black;
+    transition: all 0.2s;
+    border: 1px solid black;
+}
+
+.card:hover {
+    border-color: #761F21;
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 0 #761F21;
+}
+
+.card-top {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.35rem 0.75rem;   
+    justify-content: space-between;
+}
+
+.card h3 {
+    color: #761F21;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.tags-bottom {
+    margin-top: 0.6rem;
+}
+
+.tag {
+    font-size: 0.75rem;
+    padding: 0.1rem 0.35rem;
+    border: 1px solid black;
+    white-space: nowrap;
+}
